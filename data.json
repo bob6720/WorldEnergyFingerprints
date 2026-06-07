@@ -1,0 +1,56 @@
+{
+  "Canada": {
+    "metadata": {
+      "region": "North America",
+      "income_group": "High"
+    },
+    "timeline": {
+      "1990": {
+        "total_energy_supply_exajoules": 8.80,
+        "production_mix": {
+          "coal_peat": 11.5,
+          "oil": 32.8,
+          "gases": 25.1,
+          "biomass_waste": 4.8,
+          "nuclear": 9.2,
+          "elec_heat": 16.6
+        },
+        "consumption_sectors": {
+          "households": 18.5,
+          "industry": 34.0,
+          "transport": 27.5,
+          "services": 20.0
+        },
+        "trade_dependency": {
+          "domestic_extraction": 135.0,
+          "net_imports": -35.0
+        },
+        "renewable_share": 16.8,
+        "carbon_intensity": 220
+      },
+      "2024": {
+        "total_energy_supply_exajoules": 11.87,
+        "production_mix": {
+          "coal_peat": 4.6,
+          "oil": 47.7,
+          "gases": 36.1,
+          "biomass_waste": 0.3,
+          "nuclear": 4.3,
+          "elec_heat": 7.0
+        },
+        "consumption_sectors": {
+          "households": 16.1,
+          "industry": 23.3,
+          "transport": 30.5,
+          "services": 13.6
+        },
+        "trade_dependency": {
+          "domestic_extraction": 290.0,
+          "net_imports": -190.0
+        },
+        "renewable_share": 23.8,
+        "carbon_intensity": 138
+      }
+    }
+  }
+}

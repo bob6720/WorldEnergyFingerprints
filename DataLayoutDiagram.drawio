@@ -1,0 +1,142 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="Page-1" id="McrIVcWYErj_H_k32sDF">
+    <mxGraphModel dx="586" dy="1705" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-13" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="World Energy Usage Data&lt;br&gt;JSON dataset" vertex="1">
+          <mxGeometry height="70" width="155" x="230" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-22" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-9" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Country" vertex="1">
+          <mxGeometry height="90" width="140" x="140" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-10" parent="SDuWwAyISaUj_ho-9iaq-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="income_group" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-11" parent="SDuWwAyISaUj_ho-9iaq-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="region" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-43" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="440" />
+              <mxPoint x="360" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-44" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="440" />
+              <mxPoint x="360" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-45" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="540" />
+              <mxPoint x="370" y="540" />
+              <mxPoint x="370" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-46" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-47" edge="1" parent="1" source="SDuWwAyISaUj_ho-9iaq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SDuWwAyISaUj_ho-9iaq-35">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="565" />
+              <mxPoint x="140" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-14" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="timeline" vertex="1">
+          <mxGeometry height="60" width="152.5" x="133.75" y="410" as="geometry">
+            <mxRectangle height="30" width="80" x="237.5" y="560" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-15" parent="SDuWwAyISaUj_ho-9iaq-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="1990-2025" vertex="1">
+          <mxGeometry height="30" width="152.5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-23" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Production Mix" vertex="1">
+          <mxGeometry height="210" width="140" x="425" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-16" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Coal_peat" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-18" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Gases" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-19" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Biomass_waste" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-41" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Electrical_heat" vertex="1">
+          <mxGeometry height="30" width="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-40" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Nuclear" vertex="1">
+          <mxGeometry height="30" width="140" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-21" parent="SDuWwAyISaUj_ho-9iaq-23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Oil" vertex="1">
+          <mxGeometry height="30" width="140" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-27" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Consumption Sectors" vertex="1">
+          <mxGeometry height="150" width="140" x="425" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-28" parent="SDuWwAyISaUj_ho-9iaq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Households" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-29" parent="SDuWwAyISaUj_ho-9iaq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Industry" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-30" parent="SDuWwAyISaUj_ho-9iaq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Transport" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-42" parent="SDuWwAyISaUj_ho-9iaq-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Services" vertex="1">
+          <mxGeometry height="30" width="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-31" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Trade Dependency" vertex="1">
+          <mxGeometry height="120" width="140" x="425" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-32" parent="SDuWwAyISaUj_ho-9iaq-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Domestic_extraction" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-33" parent="SDuWwAyISaUj_ho-9iaq-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Net_import" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-34" parent="SDuWwAyISaUj_ho-9iaq-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Item 3" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-35" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Renewable Share" vertex="1">
+          <mxGeometry height="60" width="140" x="210" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="SDuWwAyISaUj_ho-9iaq-39" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Carbon Intensity" vertex="1">
+          <mxGeometry height="60" width="140" x="210" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLTa9SrWb-Bo3tC4lY9-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="300" width="530" x="90" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLTa9SrWb-Bo3tC4lY9-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="World Map" vertex="1">
+          <mxGeometry height="210" width="300" x="120" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLTa9SrWb-Bo3tC4lY9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Filters&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="140" x="470" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLTa9SrWb-Bo3tC4lY9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;color: rgb(75, 255, 123);&quot;&gt;Country&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;color: rgb(75, 255, 123);&quot;&gt;Energy type used (coal, gas, oil, nuclear, hydro, wind, solar, biomass)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 31, 39);&quot;&gt;Energy used by (Household, Industry, Transport, Services)&lt;br&gt;&lt;/font&gt;Where Energy sourced from (domestic, Import)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="540" width="530" x="90" y="1090" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

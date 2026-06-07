@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Energy Statistics Map</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        
+        #map-container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            border: 1px solid #ccc;
+            background: #fff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        /* Target the country paths inside the SVG */
+        svg path {
+            fill: #d3d3d3; /* Default country color */
+            stroke: #ffffff; /* Border color */
+            stroke-width: 1;
+            cursor: pointer;
+            transition: fill 0.2s ease, transform 0.2s ease;
+        }
+
+        /* Hover effect */
+        svg path:hover {
+            fill: #4A90E2; 
+        }
+
+        /* Active/Selected country state */
+        svg path.selected {
+            fill: #2C3E50;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">World Energy Statistics</h1>
+    <h3 id="country-display" style="text-align: center; color: #555;">Click on a country</h3>
+
+    <div id="map-container"></div>
+
+    <script>
+        // 1. Fetch and inject the local SVG file
+        fetch('world.svg')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Failed to load world.svg');
+                }
+                return response.text();
+            })
+            .then(svgData => {
+                const container = document.getElementById('map-container');
+                container.innerHTML = svgData;
+
+                // 2. Initialize the click listeners once the SVG is in the DOM
+                initializeMap();
+            })
+            .catch(error => {
+                console.error('Error loading the map:', error);
+                document.getElementById('country-display').innerText = "Error loading map.";
+            });
+
+        function initializeMap() {
+            const display = document.getElementById('country-display');
+            // Select all path elements that have an ID (your countries)
+            const countries = document.querySelectorAll('#map-container svg path[id]');
+
+            countries.forEach(country => {
+                country.addEventListener('click', function() {
+                    // Remove "selected" class from any previously clicked country
+                    countries.forEach(c => c.classList.remove('selected'));
+
+                    // Add "selected" class to the clicked country
+                    this.classList.add('selected');
+
+                    // Grab the metadata from the SVG path attributes
+                    const countryCode = this.getAttribute('id');
+                    const countryName = this.getAttribute('title');
+
+                    // Update display text (You can trigger your data fetching here!)
+                    display.innerText = `Selected: ${countryName} (${countryCode})`;
+                    
+                    // Example: Send this to a custom function to load your Energy Stats
+                    loadEnergyData(countryCode);
+                });
+            });
+        }
+
+        function loadEnergyData(code) {
+            console.log(`Loading energy stats for: ${code}`);
+            // Your future logic here (e.g., fetch data from a CSV/JSON file)
+        }
+    </script>
+</body>
+</html>
